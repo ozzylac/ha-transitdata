@@ -1,0 +1,12 @@
+{
+  "domain": "transitdata",
+  "name": "TransitData",
+  "codeowners": ["@ozzylac"],
+  "config_flow": true,
+  "documentation": "https://github.com/ozzylac/ha-transitdata",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/ozzylac/ha-transitdata/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

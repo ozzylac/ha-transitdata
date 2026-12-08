@@ -1,0 +1,49 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "TransitData API key",
+        "description": "Get a free key at https://transitdata-api.ozzylac.workers.dev/signup",
+        "data": { "api_key": "API key" }
+      },
+      "network": {
+        "title": "Network",
+        "data": { "network": "Network" }
+      },
+      "search": {
+        "title": "Find your stop",
+        "data": { "mode": "Mode", "query": "Stop name" }
+      },
+      "station": {
+        "title": "Choose your stop",
+        "data": { "station": "Stop" }
+      },
+      "reauth_confirm": {
+        "title": "New API key",
+        "data": { "api_key": "API key" }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach TransitData API.",
+      "invalid_auth": "Invalid API key.",
+      "no_stations": "No stop found. Try another name."
+    },
+    "abort": {
+      "already_configured": "This stop is already configured.",
+      "reauth_successful": "API key updated."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Refresh",
+        "data": { "scan_interval": "Refresh interval (seconds, min 60)" }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "next_departure": { "name": "Next departure" }
+    }
+  }
+}

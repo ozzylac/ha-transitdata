@@ -1,0 +1,64 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Clé TransitData API",
+        "description": "Clé gratuite sur https://transitdata-api.ozzylac.workers.dev/signup",
+        "data": {
+          "api_key": "Clé API"
+        }
+      },
+      "network": {
+        "title": "Réseau",
+        "data": {
+          "network": "Réseau"
+        }
+      },
+      "search": {
+        "title": "Trouver votre arrêt",
+        "data": {
+          "mode": "Mode",
+          "query": "Nom de l'arrêt"
+        }
+      },
+      "station": {
+        "title": "Choisir votre arrêt",
+        "data": {
+          "station": "Arrêt"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Nouvelle clé API",
+        "data": {
+          "api_key": "Clé API"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossible de joindre TransitData API.",
+      "invalid_auth": "Clé API invalide.",
+      "no_stations": "Aucun arrêt trouvé. Essayez un autre nom."
+    },
+    "abort": {
+      "already_configured": "Cet arrêt est déjà configuré.",
+      "reauth_successful": "Clé API mise à jour."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Actualisation",
+        "data": {
+          "scan_interval": "Intervalle d'actualisation (secondes, min 60)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "next_departure": {
+        "name": "Prochain départ"
+      }
+    }
+  }
+}
