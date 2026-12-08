@@ -1,6 +1,6 @@
 # TransitData for Home Assistant
 
-Live public transport departures in Home Assistant for 18 networks across Europe, powered by [TransitData API](https://transitdata-api.ozzylac.workers.dev/docs-en).
+Live public transport departures in Home Assistant for 17 networks across Europe, powered by [TransitData API](https://transitdata-api.ozzylac.workers.dev/docs-en).
 
 **Supported networks:** Norway, Finland, Sweden, Czechia, Germany (trains), London, Vienna, Lisbon, Zagreb, and in France: Montpellier, Toulon, Bordeaux, Rennes, Nantes, Nice, Angers, Toulouse.
 
