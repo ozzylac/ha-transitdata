@@ -1,8 +1,8 @@
 # TransitData for Home Assistant
 
-Live public transport departures in Home Assistant for 17 networks across Europe, powered by [TransitData API](https://transitdata-api.ozzylac.workers.dev/docs-en).
+Live public transport departures in Home Assistant for 18 networks in Europe and Australia, powered by [TransitData API](https://transitdata-api.ozzylac.workers.dev/docs-en).
 
-**Supported networks:** Norway, Finland, Sweden, Czechia, Germany (trains), London, Vienna, Lisbon, Zagreb, and in France: Montpellier, Toulon, Bordeaux, Rennes, Nantes, Nice, Angers, Toulouse.
+**Supported networks:** Norway, Finland, Sweden, Czechia, Germany (trains), London, Vienna, Lisbon, Zagreb, and in France: Montpellier, Toulon, Bordeaux, Rennes, Nantes, Nice, Angers, Toulouse; and Brisbane / Gold Coast / Sunshine Coast in Australia.
 
 Each configured stop creates a **Next departure** sensor (timestamp) with the line, direction, minutes left, delay, and the next 10 departures as attributes. Set up entirely from the UI: no YAML.
 
